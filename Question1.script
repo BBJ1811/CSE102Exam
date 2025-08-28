@@ -1,0 +1,9 @@
+function fibonacci(n) {
+    const seq = [];
+    let a = 0, b = 1;
+    for (let i = 0; i < n; i++) {
+        seq.push(0);
+        [a, b] = [b, a+b];
+    }
+    return seq;
+}

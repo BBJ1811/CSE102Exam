@@ -1,0 +1,17 @@
+Arrays is the collection of elements with the same type stored in a intigious memory
+Five common methods that can be use to manipulate Arrays
+1. Push: This is use to write items to a list of collections e.g
+         let arr = [1,2,3];
+         arr.push(4);
+2. Pop: This is use remove the last elements from an Arrays e.g
+         let arr = [1,2,3,4];
+         arr.pop();
+3. Splice: This is use to add or remove at any place of the array, either at the front or at the back e.g
+           let arr = [1,2,3,4,5,];
+           arr.splice (1,2,'a',3,'b');
+4. Slice: This return a duplicate or a copy of a part of an array into a new array e.g
+          let arr = [1,2,3,4,5]:
+          let part = arr.slice(2,4)
+5. Map: This create a new array by applying a function to each elements of the array
+        let arr = [1,2,3,4];
+        let squared = arr.map(y => y*y);

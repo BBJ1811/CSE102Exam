@@ -1,0 +1,5 @@
+function isPalindrome(word) {
+    const normalWord = word.toLowerCase();
+    const reversedWord = normalWord.split('').reversedWord().join(''):
+    return normalWord === reversedWord;
+}
